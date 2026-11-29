@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 import dynamic from "next/dynamic"
 import { NavbarWithAuth } from "@/components/navbar-with-auth"
 import { HeroSection } from "@/components/hero-section"
@@ -19,8 +20,8 @@ const Footer = dynamic(() => import("@/components/footer").then((mod) => mod.Foo
 const MobileStickyCTA = dynamic(() => import("@/components/mobile-sticky-cta").then((mod) => mod.MobileStickyCTA))
 
 export const metadata: Metadata = {
-  title: { absolute: "Comparateur énergie en Wallonie | Électricité et gaz" },
-  description: "En Wallonie, préparez votre démarche pour l’électricité ou le gaz. Estimation indicative, étapes expliquées et parcours adaptés aux particuliers et pros.",
+  title: { absolute: "Comparateur énergie Wallonie | Service privé" },
+  description: "Comparateur énergie Wallonie privé pour comparer l’électricité et le gaz et être accompagné dans le changement de fournisseur. CompaCWaPE est l’outil officiel de la CWaPE; économies éventuelles non garanties.",
   alternates: {
     canonical: "https://jeconomisemonenergie.eu/",
     languages: {
@@ -29,8 +30,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Comparateur énergie en Wallonie | Jeconomisemonenergie.eu",
-    description: "Un parcours énergie destiné aux particuliers et professionnels de Wallonie.",
+    title: "Comparateur énergie Wallonie | Jeconomisemonenergie.eu",
+    description: "Service privé de comparaison d’offres d’électricité et de gaz et d’accompagnement au changement de fournisseur en Wallonie. CompaCWaPE est l’outil officiel de la CWaPE.",
     url: "https://jeconomisemonenergie.eu/",
     locale: "fr_BE",
     type: "website",
@@ -60,10 +61,10 @@ export default function HomePage() {
           <div className="mx-auto grid max-w-7xl gap-8 px-4 md:grid-cols-2 md:px-6 lg:px-8">
             <div>
               <h2 id="parcours-accompagnement" className="text-xl font-bold tracking-tight text-foreground md:text-3xl">
-                Un parcours d’accompagnement pour votre énergie en Wallonie
+                Comparateur énergie Wallonie : comparaison privée et accompagnement
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
-                Choisissez le parcours qui correspond à votre situation, particulier ou professionnel, puis renseignez les éléments demandés sur votre contrat et votre consommation. Ces informations servent à préparer votre demande d’accompagnement; elles ne déclenchent pas automatiquement un changement de fournisseur.
+                Jeconomisemonenergie.eu est un service privé de comparaison et d’accompagnement pour le changement de fournisseur d’électricité et de gaz en Wallonie. Particuliers et professionnels peuvent demander un examen de leur situation et être recontactés pour étudier les prochaines étapes; aucune souscription n’est automatique.
               </p>
               <ol className="mt-5 list-inside list-decimal space-y-2 text-sm leading-relaxed text-muted-foreground md:text-base">
                 <li>Décrivez votre situation et le type d’énergie concerné.</li>
@@ -77,7 +78,7 @@ export default function HomePage() {
                 Comprendre l’estimation et la comparaison tarifaire
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
-                Le simulateur fournit un repère indicatif à partir des informations saisies. Ce résultat n’est ni un devis ni une économie garantie : il ne repose pas sur une comparaison exhaustive et actualisée en temps réel de toutes les offres adaptées à votre profil.
+                L’estimation affichée à partir des informations saisies est indicative. Elle ne constitue ni un devis ni une économie garantie, et ne signifie pas qu’une comparaison exhaustive et actualisée en temps réel de toutes les offres adaptées à votre profil a été réalisée.
               </p>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground md:text-base">
                 Pour comparer des tarifs, vérifiez les fiches tarifaires en vigueur, les frais fixes, les composantes de réseau et prélèvements, ainsi que la durée et les conditions du contrat. Les offres et leur disponibilité peuvent varier selon la situation et le lieu de fourniture en Wallonie.
@@ -86,6 +87,33 @@ export default function HomePage() {
                 Le parcours vous aide à structurer une demande; il ne remplace pas la lecture des conditions contractuelles ni les outils officiels de comparaison.
               </p>
             </div>
+          </div>
+        </section>
+        <section aria-labelledby="ressources-wallonie" className="py-12 md:py-16">
+          <div className="mx-auto max-w-7xl px-4 md:px-6 lg:px-8">
+            <h2 id="ressources-wallonie" className="text-xl font-bold tracking-tight text-foreground md:text-3xl">
+              S’informer avant de choisir un contrat en Wallonie
+            </h2>
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground md:text-base">
+              Nos guides pratiques sont distincts de CompaCWaPE, l’outil officiel de comparaison de la CWaPE. Jeconomisemonenergie.eu est un service privé de comparaison et d’accompagnement pour changer de fournisseur; l’estimation affichée reste indicative.
+            </p>
+            <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                { href: "/guides/facture-electricite-gaz-wallonie", label: "Comprendre sa facture d’électricité et de gaz" },
+                { href: "/guides/comparateurs-prix-electricite-gaz-belgique", label: "Comparer les contrats et leurs conditions" },
+                { href: "/comparateur-gaz-wallonie", label: "Examiner un contrat de gaz en Wallonie" },
+                { href: "/cwape-simulateur", label: "Découvrir CompaCWaPE, l’outil officiel" },
+              ].map((resource) => (
+                <li key={resource.href}>
+                  <Link href={resource.href} className="block rounded-xl border border-border bg-card p-4 text-sm font-medium text-foreground transition hover:border-primary/40 hover:bg-primary/5">
+                    {resource.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <Link href="/guides" className="mt-4 inline-block text-sm font-semibold text-primary underline underline-offset-4">
+              Voir tous les guides énergie
+            </Link>
           </div>
         </section>
         <TarifsSection />

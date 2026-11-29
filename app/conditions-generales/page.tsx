@@ -50,7 +50,7 @@ export default function ConditionsGeneralesPage() {
               </div>
               
               <p className="text-muted-foreground leading-relaxed">
-                Le site <span className="text-foreground font-medium">jeconomisemonenergie.eu</span> met à disposition un simulateur gratuit et sans engagement pour estimer vos économies d&apos;énergie.
+                  Le site <span className="text-foreground font-medium">jeconomisemonenergie.eu</span> propose un service privé de comparaison et d’accompagnement pour les démarches d’électricité et de gaz. Les estimations sont indicatives et ne garantissent pas une économie.
               </p>
             </section>
 
@@ -78,14 +78,14 @@ export default function ConditionsGeneralesPage() {
                   <Gift className="size-5 text-primary" />
                 </div>
                 <div>
-                  <h2 className="text-xl font-semibold text-foreground">Article 3 - Gratuité</h2>
-                  <p className="text-sm text-muted-foreground">Service gratuit</p>
+                  <h2 className="text-xl font-semibold text-foreground">Article 3 - Conditions tarifaires</h2>
+                  <p className="text-sm text-muted-foreground">Frais et rémunération</p>
                 </div>
               </div>
               
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  La simulation est <span className="text-foreground font-medium">100% gratuite</span>.
+                  Les informations disponibles ici ne permettent pas de confirmer si le service est sans frais pour le client ni si le site perçoit une rémunération de fournisseurs. Demandez confirmation des éventuels frais et partenariats commerciaux avant toute décision.
                 </p>
                 <p>
                   Jeconomisemonenergie.eu pourra vous recontacter par téléphone ou email si vous laissez vos coordonnées dans le formulaire.

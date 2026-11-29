@@ -96,9 +96,9 @@ const faqs = [
       "En 2026, le tarif variable redevient souvent compétitif après la flambée des prix, mais le tarif fixe sécurise votre budget pendant 1 à 3 ans. Le bon choix dépend de votre tolérance au risque : un comparateur sérieux simule les deux formules afin que vous compariez le meilleur tarif fixe et le meilleur tarif variable côte à côte.",
   },
   {
-    question: "Comparer le meilleur tarif est-il gratuit ?",
+    question: "Le service de comparaison est-il gratuit et comment est-il rémunéré ?",
     answer:
-      "Oui, la comparaison avec Jeconomisemonenergie.eu est 100% gratuite et sans engagement. Nous sommes rémunérés par les fournisseurs uniquement si vous décidez de souscrire un nouveau contrat via notre service.",
+      "Les informations disponibles ici ne permettent pas de confirmer si le service est sans frais pour le client ni si Jeconomisemonenergie.eu perçoit une rémunération de fournisseurs. Demandez confirmation des éventuels frais et partenariats commerciaux avant toute décision ou souscription. Jeconomisemonenergie.eu est un service privé, distinct de l’outil officiel CompaCWaPE de la CWaPE en Wallonie.",
   },
 ]
 

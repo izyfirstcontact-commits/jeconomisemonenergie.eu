@@ -27,6 +27,7 @@ export interface GuideSection {
 
 interface GuidePageProps {
   slug: string
+  region: string
   h1: string
   intro: string
   highlights: string[]
@@ -135,6 +136,7 @@ function Block({ block }: { block: GuideBlock }) {
 
 export function GuidePageTemplate({
   slug,
+  region,
   h1,
   intro,
   highlights,
@@ -174,12 +176,14 @@ export function GuidePageTemplate({
                 Accueil
               </Link>
               <span aria-hidden="true">/</span>
-              <span className="text-foreground">Guides</span>
+              <Link href="/guides" className="transition hover:text-foreground">
+                Guides
+              </Link>
             </nav>
 
             <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary">
               <BookOpen className="size-3.5" />
-              Guide énergie Belgique
+              Guide énergie {region}
             </span>
 
             <h1 className="mt-4 text-2xl font-bold tracking-tight text-foreground text-balance md:text-4xl lg:text-[2.75rem] lg:leading-tight">

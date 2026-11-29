@@ -1,3 +1,4 @@
+import Link from "next/link"
 import { Badge } from "@/components/ui/badge"
 import {
   Accordion,
@@ -8,19 +9,19 @@ import {
 
 const faqs = [
   {
-    question: "Le service est-il vraiment gratuit ?",
+    question: "Le service est-il gratuit et comment est-il rémunéré ?",
     answer:
-      "Oui. Notre comparateur est 100% gratuit et sans engagement. Nous sommes rémunérés par les fournisseurs seulement si vous choisissez une offre via notre plateforme.",
+      "Les informations disponibles ici ne permettent pas de confirmer si le service est sans frais pour le client ni si Jeconomisemonenergie.eu perçoit une rémunération de fournisseurs. Demandez la confirmation des éventuels frais et des partenariats commerciaux avant toute décision ou souscription. Jeconomisemonenergie.eu est un service privé; CompaCWaPE est l’outil officiel de comparaison de la CWaPE en Wallonie.",
   },
   {
     question: "Combien de temps prend le changement de fournisseur ?",
     answer:
-      "Très peu de temps. Après validation, le changement se fait généralement en 2 à 4 semaines sans interruption de service.",
+      "Le délai dépend de votre situation, du contrat et des démarches du fournisseur choisi. Demandez-lui de confirmer la date prévue et les formalités applicables avant de souscrire.",
   },
   {
     question: "Y a-t-il des frais de résiliation avec mon fournisseur actuel ?",
     answer:
-      "Dans la plupart des cas, il n'y a pas de frais. Nos conseillers vérifient votre situation et vous informent clairement avant toute démarche.",
+      "Les éventuels frais et conditions dépendent de votre contrat et de votre situation. Vérifiez les clauses applicables et demandez une confirmation au fournisseur avant toute démarche.",
   },
   {
     question: "Mes données personnelles sont-elles en sécurité ?",
@@ -35,12 +36,12 @@ const faqs = [
   {
     question: "Jeconomisemonenergie.eu est-il compatible avec Sibelga, Ores et Fluvius ?",
     answer:
-      "Oui, sur tout le territoire belge. Le gestionnaire de réseau de distribution (GRD) dépend de votre région : Sibelga à Bruxelles-Capitale, Ores (et RESA) en Wallonie, et Fluvius en Flandre. Le GRD ne change jamais lorsque vous changez de fournisseur : votre compteur, y compris un compteur bi-horaire, reste identique et notre comparaison fonctionne quel que soit votre GRD.",
+      "Le parcours commercial du site s’adresse au public wallon. Le gestionnaire de réseau dépend de votre adresse et de votre région; pour les offres en Wallonie, CompaCWaPE est l’outil officiel de comparaison. Le service privé de Jeconomisemonenergie.eu ne prétend pas couvrir tous les marchés régionaux ni comparer toutes les offres en temps réel.",
   },
   {
-    question: "Comment sont calculées les économies estimées ?",
+    question: "Comment interpréter l’estimation affichée ?",
     answer:
-      "Nous comparons votre consommation actuelle avec les tarifs du marché pour vous proposer l'offre la plus avantageuse.",
+      "L’estimation est un repère indicatif fondé sur les renseignements saisis. Elle ne constitue ni un devis, ni une économie garantie, ni le résultat d’une comparaison exhaustive et actualisée en temps réel des offres. Pour comparer les tarifs disponibles en Wallonie, consultez CompaCWaPE.",
   },
 ]
 
@@ -80,12 +81,12 @@ export function FAQSection() {
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
             Nos experts sont à votre disposition pour répondre à vos questions et vous accompagner sans engagement.
           </p>
-          <a
+          <Link
             href="/#formulaire"
             className="mt-6 inline-flex w-full sm:w-auto items-center justify-center rounded-2xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-md transition hover:bg-primary/90 hover:shadow-lg"
           >
-            Contactez un conseiller gratuitement
-          </a>
+            Demander à être contacté
+          </Link>
         </div>
       </div>
     </section>
