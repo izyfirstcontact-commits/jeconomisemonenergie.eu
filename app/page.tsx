@@ -64,7 +64,7 @@ export default function HomePage() {
                 Comparateur énergie Wallonie : comparaison privée et accompagnement
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
-                Jeconomisemonenergie.be est un service privé de comparaison et d’accompagnement pour le changement de fournisseur d’électricité et de gaz en Wallonie. Particuliers et professionnels peuvent demander un examen de leur situation et être recontactés pour étudier les prochaines étapes; aucune souscription n’est automatique.
+                Jeconomisemonenergie.eu est un service privé de comparaison et d’accompagnement pour le changement de fournisseur d’électricité et de gaz en Wallonie. Particuliers et professionnels peuvent demander un examen de leur situation et être recontactés pour étudier les prochaines étapes; aucune souscription n’est automatique.
               </p>
               <ol className="mt-5 list-inside list-decimal space-y-2 text-sm leading-relaxed text-muted-foreground md:text-base">
                 <li>Décrivez votre situation et le type d’énergie concerné.</li>
@@ -95,7 +95,7 @@ export default function HomePage() {
               S’informer avant de choisir un contrat en Wallonie
             </h2>
             <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground md:text-base">
-              Nos guides pratiques sont distincts de CompaCWaPE, l’outil officiel de comparaison de la CWaPE. Jeconomisemonenergie.be est un service privé de comparaison et d’accompagnement pour changer de fournisseur; l’estimation affichée reste indicative.
+              Nos guides pratiques sont distincts de CompaCWaPE, l’outil officiel de comparaison de la CWaPE. Jeconomisemonenergie.eu est un service privé de comparaison et d’accompagnement pour changer de fournisseur; l’estimation affichée reste indicative.
             </p>
             <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {[

@@ -11,7 +11,7 @@ const faqs = [
   {
     question: "Le service est-il gratuit et comment est-il rémunéré ?",
     answer:
-      "Les informations disponibles ici ne permettent pas de confirmer si le service est sans frais pour le client ni si Jeconomisemonenergie.be perçoit une rémunération de fournisseurs. Demandez la confirmation des éventuels frais et des partenariats commerciaux avant toute décision ou souscription. Jeconomisemonenergie.be est un service privé; CompaCWaPE est l’outil officiel de comparaison de la CWaPE en Wallonie.",
+      "Les informations disponibles ici ne permettent pas de confirmer si le service est sans frais pour le client ni si Jeconomisemonenergie.eu perçoit une rémunération de fournisseurs. Demandez la confirmation des éventuels frais et des partenariats commerciaux avant toute décision ou souscription. Jeconomisemonenergie.eu est un service privé; CompaCWaPE est l’outil officiel de comparaison de la CWaPE en Wallonie.",
   },
   {
     question: "Combien de temps prend le changement de fournisseur ?",

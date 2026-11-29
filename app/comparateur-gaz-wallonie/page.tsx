@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 }
 
 const intro =
-  "Vous cherchez un comparateur de gaz en Wallonie ? Jeconomisemonenergie.be est un service privé de comparaison et d’accompagnement pour le changement de fournisseur d’électricité et de gaz. Ce guide présente les critères à examiner; toute estimation affichée est indicative, ne constitue pas une offre contractuelle et ne couvre pas nécessairement toutes les offres en temps réel. CompaCWaPE est l’outil officiel de comparaison de la CWaPE."
+  "Vous cherchez un comparateur de gaz en Wallonie ? Jeconomisemonenergie.eu est un service privé de comparaison et d’accompagnement pour le changement de fournisseur d’électricité et de gaz. Ce guide présente les critères à examiner; toute estimation affichée est indicative, ne constitue pas une offre contractuelle et ne couvre pas nécessairement toutes les offres en temps réel. CompaCWaPE est l’outil officiel de comparaison de la CWaPE."
 
 const highlights = [
   "Comprendre les contrats de gaz en Wallonie",

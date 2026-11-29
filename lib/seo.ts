@@ -39,7 +39,7 @@ export const SILO_PAGES: SiloPage[] = [
     title: "Comparateur gaz Wallonie : contrats et critères | Guide",
     h1: "Comparateur de gaz en Wallonie : contrats et critères à examiner",
     description:
-      "Repères pour comparer les contrats de gaz en Wallonie : prix du kWh, frais, tarif fixe ou variable et conditions. Jeconomisemonenergie.be est un service privé de comparaison et d’accompagnement au changement de fournisseur; CompaCWaPE est l’outil officiel de la CWaPE.",
+      "Repères pour comparer les contrats de gaz en Wallonie : prix du kWh, frais, tarif fixe ou variable et conditions. Jeconomisemonenergie.eu est un service privé de comparaison et d’accompagnement au changement de fournisseur; CompaCWaPE est l’outil officiel de la CWaPE.",
     region: "Wallonie",
     keywords: [
       "comparateur gaz Wallonie",
@@ -263,7 +263,7 @@ export const GUIDE_PAGES: GuidePage[] = [
     title: "Comparateur énergie Wallonie : repères et critères | Guide",
     h1: "Comparateur énergie Wallonie : comparer électricité et gaz",
     description:
-      "Repères pour comparer les contrats d’électricité et de gaz en Wallonie. Jeconomisemonenergie.be est un service privé de comparaison et d’accompagnement au changement de fournisseur; CompaCWaPE, outil officiel de la CWaPE, permet de consulter les offres wallonnes.",
+      "Repères pour comparer les contrats d’électricité et de gaz en Wallonie. Jeconomisemonenergie.eu est un service privé de comparaison et d’accompagnement au changement de fournisseur; CompaCWaPE, outil officiel de la CWaPE, permet de consulter les offres wallonnes.",
     region: "Wallonie",
     keywords: [
       "comparateur énergie Wallonie",
