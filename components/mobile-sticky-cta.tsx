@@ -9,11 +9,16 @@ export function MobileStickyCTA() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsVisible(window.scrollY > 520)
-      setShowScrollTop(window.scrollY > 900)
+      const form = document.getElementById("formulaire")
+      const bounds = form?.getBoundingClientRect()
+      const formIsVisible = Boolean(bounds && bounds.top < window.innerHeight && bounds.bottom > 0)
+
+      setIsVisible(window.scrollY > 520 && !formIsVisible)
+      setShowScrollTop(window.scrollY > 900 && !formIsVisible)
     }
 
     window.addEventListener("scroll", handleScroll, { passive: true })
+    handleScroll()
     return () => window.removeEventListener("scroll", handleScroll)
   }, [])
 

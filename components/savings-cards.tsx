@@ -10,7 +10,6 @@ import { useClientType } from "@/components/client-type-context"
 type SavingsExample = {
   icon: typeof Home
   type: string
-  location: string
   currentBill: number
   newBill: number
   savings: number
@@ -24,31 +23,28 @@ const particulierExamples: SavingsExample[] = [
   {
     icon: Home,
     type: "Appartement",
-    location: "Bruxelles",
     currentBill: 120,
     newBill: 85,
     savings: 420,
     percentage: 29,
     badge: "Populaire",
     image: "/images/savings/appartement-bruxelles.png",
-    imageAlt: "Salon lumineux d'un appartement moderne à Bruxelles avec cuisine ouverte",
+    imageAlt: "Salon lumineux d’un appartement moderne avec cuisine ouverte",
   },
   {
     icon: Building,
     type: "Maison",
-    location: "Flandre",
     currentBill: 280,
     newBill: 196,
     savings: 1008,
     percentage: 30,
     badge: "Meilleure économie",
     image: "/images/savings/maison-flandre.png",
-    imageAlt: "Maison moderne en Flandre équipée de panneaux solaires et d'une pompe à chaleur",
+    imageAlt: "Maison moderne équipée de panneaux solaires et d’une pompe à chaleur",
   },
   {
     icon: Building2,
     type: "Studio",
-    location: "Wallonie",
     currentBill: 75,
     newBill: 56,
     savings: 228,
@@ -63,7 +59,6 @@ const professionnelExamples: SavingsExample[] = [
   {
     icon: Briefcase,
     type: "Bureau",
-    location: "Bruxelles",
     currentBill: 450,
     newBill: 315,
     savings: 1620,
@@ -75,7 +70,6 @@ const professionnelExamples: SavingsExample[] = [
   {
     icon: Store,
     type: "Commerce",
-    location: "Flandre",
     currentBill: 680,
     newBill: 476,
     savings: 2448,
@@ -87,7 +81,6 @@ const professionnelExamples: SavingsExample[] = [
   {
     icon: Warehouse,
     type: "Entrepôt",
-    location: "Wallonie",
     currentBill: 1200,
     newBill: 900,
     savings: 3600,
@@ -99,7 +92,6 @@ const professionnelExamples: SavingsExample[] = [
   {
     icon: Wrench,
     type: "Atelier",
-    location: "Flandre",
     currentBill: 540,
     newBill: 405,
     savings: 1620,
@@ -122,10 +114,10 @@ export function SavingsCards() {
         <div className="text-center mb-8 md:mb-10">
           <Badge className="bg-primary/10 text-primary border-primary/20 mb-4 font-medium">Exemples d{"'"}économies</Badge>
           <h2 className="text-xl font-bold tracking-tight text-foreground md:text-3xl lg:text-4xl text-balance">
-            Ce que nos clients économisent en moyenne.
+            Exemples indicatifs d’économies.
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-sm md:text-base leading-relaxed text-muted-foreground">
-            Des profils variés, des économies réelles et une approche premium pour alléger votre budget énergie.
+            Ces montants illustrent des profils de consommation et ne constituent ni une moyenne client ni une offre garantie. Le résultat dépend de votre facture et des offres disponibles à votre adresse ; le parcours résidentiel cible la Wallonie francophone.
           </p>
         </div>
 
@@ -210,7 +202,6 @@ export function SavingsCards() {
                         </div>
                         <div>
                           <CardTitle className="text-lg font-semibold text-foreground">{example.type}</CardTitle>
-                          <p className="text-sm text-muted-foreground">{example.location}</p>
                         </div>
                       </div>
                     </CardHeader>

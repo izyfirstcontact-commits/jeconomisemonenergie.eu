@@ -18,13 +18,12 @@ export function SuppliersSection() {
     <section id="fournisseurs" className="py-12 md:py-20 bg-card">
       <div className="mx-auto max-w-5xl px-4 md:px-6 lg:px-8">
         <div className="text-center mb-8 md:mb-12">
-          <Badge className="bg-primary/10 text-primary border-primary/20 mb-4 font-medium">Fournisseurs belges</Badge>
+          <Badge className="bg-primary/10 text-primary border-primary/20 mb-4 font-medium">Fournisseurs d’énergie</Badge>
           <h2 className="text-xl font-bold tracking-tight text-foreground md:text-3xl lg:text-4xl text-balance">
-            Fournisseurs belges comparés
+            Les fournisseurs présents sur le marché belge
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-sm md:text-base leading-relaxed text-muted-foreground">
-            Jeconomisemonenergie.eu compare les principaux fournisseurs d{"'"}énergie actifs à Bruxelles, en Wallonie et en
-            Flandre pour trouver l{"'"}offre la plus avantageuse selon votre consommation.
+            Le parcours résidentiel s’adresse en priorité aux particuliers de Wallonie francophone. Les fournisseurs présentés sont des acteurs du marché belge ; la disponibilité d’une offre dépend de votre adresse et des conditions du fournisseur. Le parcours professionnel existant reste accessible.
           </p>
         </div>
 
@@ -47,7 +46,7 @@ export function SuppliersSection() {
               <span className="text-xs text-muted-foreground">{supplier.note}</span>
               <span className="mt-1 inline-flex items-center gap-1 text-xs font-medium text-primary">
                 <Check className="size-3.5" />
-                Comparé
+                Fournisseur répertorié
               </span>
             </li>
           ))}
