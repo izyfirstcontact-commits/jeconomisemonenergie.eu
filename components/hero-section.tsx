@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion"
 import { MultiStepForm } from "@/components/multi-step-form"
-import { Sparkles, Shield, Clock, MapPin, Check, Zap } from "lucide-react"
+import { Sparkles, Shield, Clock, MapPin, Check, Zap, MessageCircle } from "lucide-react"
 import { useLanguage } from "@/components/language-provider"
 
 const trustBadges = [
@@ -115,6 +115,14 @@ export function HeroSection() {
                         {t("tailoredOffers")}
                       </span>
                     </div>
+                    <button
+                      type="button"
+                      onClick={() => window.dispatchEvent(new Event("open-assistance"))}
+                      className="mt-3 inline-flex items-center gap-2 rounded-full border border-white/50 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white md:hidden"
+                    >
+                      <MessageCircle className="size-4" aria-hidden="true" />
+                      Besoin d’aide ?
+                    </button>
                   </div>
                 </div>
               </div>

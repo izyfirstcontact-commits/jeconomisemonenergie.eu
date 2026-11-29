@@ -9,6 +9,7 @@ const INACTIVITY_DELAY = 25_000 // 25 secondes
 
 export function FloatingHelpWidget() {
   const [isOpen, setIsOpen] = useState(false)
+  const [isFormVisible, setIsFormVisible] = useState(false)
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
   // Une fois "vu" (auto-ouvert ou fermé) dans la session, plus d'ouverture auto.
   const seenRef = useRef(false)
@@ -35,6 +36,28 @@ export function FloatingHelpWidget() {
     setIsOpen(false)
     markSeen()
   }, [markSeen])
+
+  useEffect(() => {
+    const updateFormVisibility = () => {
+      const form = document.getElementById("formulaire")
+      const bounds = form?.getBoundingClientRect()
+      setIsFormVisible(
+        window.innerWidth < 768 && Boolean(bounds && bounds.top < window.innerHeight && bounds.bottom > 0),
+      )
+    }
+
+    const handleOpenRequest = () => openChat()
+    window.addEventListener("scroll", updateFormVisibility, { passive: true })
+    window.addEventListener("resize", updateFormVisibility)
+    window.addEventListener("open-assistance", handleOpenRequest)
+    updateFormVisibility()
+
+    return () => {
+      window.removeEventListener("scroll", updateFormVisibility)
+      window.removeEventListener("resize", updateFormVisibility)
+      window.removeEventListener("open-assistance", handleOpenRequest)
+    }
+  }, [openChat])
 
   // Déclencheur automatique : 25s d'inactivité, une seule fois par session.
   useEffect(() => {
@@ -79,7 +102,7 @@ export function FloatingHelpWidget() {
   }, [closeChat])
 
   return (
-    <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
+    <div className="fixed bottom-[calc(10rem+env(safe-area-inset-bottom))] left-4 right-auto z-40 flex flex-col items-start gap-3 md:bottom-6 md:left-auto md:right-6 md:items-end">
       {/* Fenêtre de chat */}
       {isOpen && (
         <div
@@ -120,7 +143,11 @@ export function FloatingHelpWidget() {
           type="button"
           onClick={openChat}
           aria-label="Besoin d'aide ? Ouvrir l'assistance"
-          className="flex items-center gap-2 rounded-full bg-primary py-3 pl-4 pr-5 text-sm font-semibold text-primary-foreground shadow-lg transition-all duration-200 hover:scale-105 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          aria-hidden={isFormVisible}
+          tabIndex={isFormVisible ? -1 : 0}
+          className={`flex items-center gap-2 rounded-full bg-primary py-3 pl-4 pr-5 text-sm font-semibold text-primary-foreground shadow-lg transition-all duration-200 hover:scale-105 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 ${
+            isFormVisible ? "pointer-events-none opacity-0" : ""
+          }`}
         >
           <span aria-hidden="true" className="text-lg leading-none">
             💬
