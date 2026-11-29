@@ -5,7 +5,7 @@ import { SILO_PAGES, getAlternates } from "@/lib/seo"
 const page = SILO_PAGES.find((p) => p.slug === "comparateur-gaz-wallonie")!
 
 export const metadata: Metadata = {
-  title: page.title,
+  title: { absolute: page.title },
   description: page.description,
   keywords: page.keywords,
   alternates: getAlternates(`/${page.slug}`),
@@ -19,78 +19,83 @@ export const metadata: Metadata = {
 }
 
 const intro =
-  "Cette page aide les particuliers de Wallonie à comprendre les principaux éléments d’un contrat de gaz et à préparer une comparaison. Les prix et conditions varient selon le produit, la période et le profil; les estimations du site ne constituent pas une comparaison de tarifs en temps réel ni une offre contractuelle."
+  "Vous cherchez un comparateur de gaz en Wallonie ? Ce guide explique les éléments à examiner dans un contrat et comment préparer une comparaison. Notre parcours d’accompagnement fournit une estimation indicative; il ne réalise pas une comparaison exhaustive des tarifs en temps réel et ne constitue pas une offre contractuelle."
 
 const highlights = [
-  "Repères pour la Wallonie",
-  "Contrats de gaz",
-  "Conditions à vérifier",
-  "Particuliers",
+  "Comprendre les contrats de gaz en Wallonie",
+  "Tarifs fixes et variables",
+  "Composantes du coût",
+  "Estimation indicative, pas un comparateur exhaustif en temps réel",
 ]
 
 const sections: ContentSection[] = [
   {
     id: "marche-gaz-wallonie",
-    heading: "Comprendre un contrat de gaz en Wallonie",
+    heading: "Que vérifie un comparateur de gaz en Wallonie ?",
     paragraphs: [
-      "Le choix d’un contrat dépend des conditions proposées par le fournisseur et de votre situation. Pour examiner une offre, vérifiez le prix de l’énergie, les frais fixes, la durée, les conditions promotionnelles et les modalités d’évolution du tarif.",
-      "Le gestionnaire de réseau et le fournisseur ont des rôles distincts. Les modalités applicables à votre point de fourniture sont à vérifier dans vos documents contractuels et auprès des sources officielles wallonnes.",
-      "Distinguez le prix de l’énergie des coûts de réseau, taxes et autres composantes de la facture. Les montants dépendent de l’offre et des règles en vigueur; consultez des informations datées avant toute comparaison.",
+      "Pour comparer des contrats de gaz, partez de votre consommation annuelle et de la période étudiée. Vérifiez que les offres concernent votre point de fourniture et que les hypothèses (profil, durée, taxes et frais inclus) sont comparables. Les tarifs et conditions peuvent évoluer; notez la date des informations consultées.",
+      "Un prix de fourniture n’est pas nécessairement le montant total de la facture. Examinez séparément la composante énergie, les frais fixes ou redevances, les coûts de distribution et de transport, ainsi que les taxes, prélèvements et autres postes applicables. Leur présence et leur calcul dépendent du tarif et des règles en vigueur.",
+      "Le fournisseur vend l’énergie et le gestionnaire de réseau assure des missions liées au réseau local. Identifiez le gestionnaire correspondant à votre adresse sur vos documents ou auprès des sources officielles; ne choisissez pas une offre sur la seule base d’un prix au kWh.",
+    ],
+    links: [
+      { href: "https://www.compacwape.be/", label: "Comparer les offres avec CompaCWaPE, l’outil officiel de la CWaPE", external: true },
+      { href: "https://www.cwape.be/", label: "Consulter les informations de la CWaPE, régulateur wallon", external: true },
+    ],
+  },
+  {
+    id: "tarifs-fixes-variables-gaz",
+    heading: "Tarif fixe ou variable : quelles différences ?",
+    paragraphs: [
+      "Avec un contrat à prix fixe, le prix de l’énergie prévu au contrat reste fixe pendant la durée et selon les conditions définies par le produit. Cela ne signifie pas que chaque composante de la facture totale est immuable : les frais de réseau et prélèvements peuvent répondre à d’autres règles.",
+      "Avec un tarif variable, le prix de l’énergie évolue selon une formule d’indexation et une périodicité précisées dans la fiche tarifaire. Le niveau futur n’est donc pas connu à l’avance. Consultez l’indice de référence, les dates d’indexation et les autres conditions contractuelles, sans extrapoler un tarif actuel sur toute l’année.",
+      "Les appellations et modalités exactes varient selon les contrats. Lisez la fiche tarifaire et les conditions du fournisseur pour confirmer la durée, les postes concernés et les éventuelles promotions.",
     ],
   },
   {
     id: "criteres-comparaison-gaz",
-    heading: "Les critères pour bien comparer un contrat de gaz",
+    heading: "Critères pour comparer un contrat de gaz",
     paragraphs: [
-      "Pour comparer des contrats, vérifiez le coût annuel estimé, les frais fixes, la durée, les conditions promotionnelles et le mode d’indexation. Les données doivent correspondre à votre consommation et être datées. Le parcours du site recueille des informations pour accompagner une demande; il ne compare pas en temps réel les tarifs de tous les fournisseurs.",
-      "Les offres à prix fixe et variable peuvent avoir des modalités différentes. Examinez la durée, les règles d’évolution du prix et les conditions contractuelles propres à l’offre; ne déduisez pas son coût futur d’une seule indication tarifaire.",
+      "Une comparaison utile confronte le coût estimé sur la même période et pour une consommation comparable. Vérifiez les dates de validité, les conditions d’éligibilité, la formule tarifaire et les postes inclus dans chaque estimation. Le coût calculé reste une estimation si la consommation ou les tarifs évoluent.",
     ],
     bullets: [
-      "Le prix du kWh de gaz et la redevance fixe annuelle",
-      "Le type de tarif : fixe pour la stabilité ou variable indexé sur le marché",
-      "Votre zone de distribution : ORES, RESA ou autre gestionnaire local",
-      "Le niveau de consommation lié à votre type de chauffage et de logement",
-      "Les réductions de bienvenue et la durée d'engagement éventuelle",
-      "La qualité du service client et des outils de gestion en ligne",
+      "Prix de l’énergie par kWh et formule d’indexation pour un tarif variable",
+      "Redevance ou frais fixes, durée du contrat et modalités de renouvellement",
+      "Coûts de réseau, taxes et prélèvements inclus ou exclus de la comparaison",
+      "Consommation annuelle de gaz et période de référence utilisées",
+      "Promotions : conditions d’accès, durée et tarif applicable ensuite",
+      "Disponibilité de l’offre pour votre adresse et votre situation contractuelle",
     ],
   },
   {
-    id: "economies-gaz-wallonie",
-    heading: "Comment évaluer le coût d’un contrat de gaz ?",
+    id: "limites-parcours-gaz",
+    heading: "Notre parcours n’est pas une comparaison tarifaire exhaustive en temps réel",
     paragraphs: [
-      "Une économie éventuelle dépend du contrat actuel, du profil de consommation, des conditions de la nouvelle offre et de la date de comparaison. Sans tarifs vérifiés et calculés sur une base comparable, il n’est pas possible d’annoncer un montant ou un pourcentage fiable.",
-      "L’estimation affichée par le simulateur est indicative et repose sur les informations saisies. Elle ne constitue pas une économie garantie ni une comparaison personnalisée d’offres tarifaires en temps réel.",
-      "Avant de décider, vérifiez le tarif et les conditions auprès du fournisseur concerné et comparez les composantes du coût annuel sur une période identique.",
-    ],
-  },
-  {
-    id: "demarche-changement-gaz",
-    heading: "Préparer un changement de fournisseur de gaz",
-    paragraphs: [
-      "Avant de souscrire, vérifiez les modalités, les délais et les éventuels frais applicables à votre contrat auprès du fournisseur concerné et dans les sources officielles. Ne supposez pas que toutes les situations suivent les mêmes conditions.",
-      "Le parcours de Jeconomisemonenergie.eu est une démarche commerciale distincte. Son estimation est indicative; elle ne constitue pas une comparaison tarifaire en temps réel ni une promesse d’économie.",
+      "Le parcours de Jeconomisemonenergie.eu recueille des informations pour préparer une demande d’accompagnement. Le simulateur peut fournir une estimation indicative à partir des renseignements saisis, mais il ne consulte pas en temps réel l’ensemble des fiches tarifaires de tous les fournisseurs et ne classe pas toutes les offres disponibles.",
+      "Il ne s’agit ni d’un devis, ni d’un classement indépendant, ni d’une économie garantie. Pour une comparaison actuelle, utilisez CompaCWaPE et consultez les documents tarifaires officiels des fournisseurs; contrôlez les hypothèses et la date du résultat avant de décider.",
     ],
     links: [
-      { href: "/changement-fournisseur-energie", label: "Consulter le guide pratique du changement en Wallonie" },
+      { href: "https://www.compacwape.be/", label: "Accéder à CompaCWaPE", external: true },
+      { href: "/cwape-simulateur", label: "Lire notre guide sur CompaCWaPE" },
+      { href: "/changement-fournisseur-energie", label: "Préparer un changement de fournisseur en Wallonie" },
     ],
   },
 ]
 
 const faqs = [
   {
-    question: "Quels critères examiner dans un contrat de gaz ?",
+    question: "Que compare un comparateur de gaz en Wallonie ?",
     answer:
-      "Vérifiez le prix de l’énergie, les frais fixes, la durée, les promotions et les modalités d’évolution du tarif dans les conditions du fournisseur.",
+      "Une comparaison devrait prendre en compte le prix de l’énergie, les frais fixes, le profil de consommation, les coûts de réseau et prélèvements, ainsi que les conditions et dates des tarifs. CompaCWaPE est l’outil officiel wallon de comparaison.",
   },
   {
-    question: "Le parcours compare-t-il les tarifs de gaz en temps réel ?",
+    question: "Un tarif fixe garantit-il une facture totale fixe ?",
     answer:
-      "Non. Le parcours fournit une estimation indicative; il ne compare pas en temps réel l’ensemble des tarifs disponibles et ne garantit pas d’économie.",
+      "Non. Le prix de l’énergie peut être fixe selon le contrat, mais d’autres composantes de la facture peuvent suivre des règles distinctes. Vérifiez les postes concernés dans la fiche tarifaire.",
   },
   {
-    question: "Où vérifier les conditions de changement ?",
+    question: "Votre parcours compare-t-il les tarifs de gaz en temps réel ?",
     answer:
-      "Consultez les conditions de votre contrat, les informations du fournisseur choisi et les ressources officielles wallonnes avant de souscrire.",
+      "Non. Il prépare une demande d’accompagnement et peut fournir une estimation indicative; il ne compare pas de manière exhaustive les tarifs de tous les fournisseurs en temps réel.",
   },
 ]
 

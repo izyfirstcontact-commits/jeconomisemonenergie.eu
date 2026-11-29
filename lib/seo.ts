@@ -36,10 +36,10 @@ export const SILO_PAGES: SiloPage[] = [
   },
   {
     slug: "comparateur-gaz-wallonie",
-    title: "Comparer un contrat de gaz en Wallonie : critères et repères | Guide",
-    h1: "Comment comparer un contrat de gaz en Wallonie ?",
+    title: "Comparateur gaz Wallonie : comprendre son contrat | Guide",
+    h1: "Comment comprendre et comparer un contrat de gaz en Wallonie ?",
     description:
-      "Les critères pour examiner un contrat de gaz en Wallonie : prix, frais fixes, durée et conditions. Notre parcours fournit une estimation indicative, pas un classement de tarifs en temps réel.",
+      "Contrat de gaz en Wallonie : tarifs fixes ou variables, composantes du coût et critères de comparaison. Estimation indicative, sans comparaison exhaustive en temps réel.",
     region: "Wallonie",
     keywords: [
       "comparateur gaz Wallonie",
@@ -69,10 +69,10 @@ export const SILO_PAGES: SiloPage[] = [
   },
   {
     slug: "changement-fournisseur-energie",
-    title: "Changer de fournisseur d’énergie en Wallonie | Guide",
-    h1: "Changer de fournisseur d’énergie en Wallonie : les démarches",
+    title: "Changer de fournisseur en Wallonie : démarches et conseils",
+    h1: "Changer de fournisseur en Wallonie : démarches et conseils",
     description:
-      "Repères pour préparer un changement de fournisseur d’électricité ou de gaz en Wallonie. Vérifiez les modalités et délais applicables auprès de votre fournisseur.",
+      "Préparez un changement de fournisseur d’énergie en Wallonie : documents utiles, étapes et points à vérifier selon votre contrat et votre situation.",
     region: "Wallonie",
     keywords: [
       "changement fournisseur énergie",
