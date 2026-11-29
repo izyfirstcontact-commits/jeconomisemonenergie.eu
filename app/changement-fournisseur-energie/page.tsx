@@ -5,7 +5,7 @@ import { SILO_PAGES, getAlternates } from "@/lib/seo"
 const page = SILO_PAGES.find((p) => p.slug === "changement-fournisseur-energie")!
 
 export const metadata: Metadata = {
-  title: page.title,
+  title: { absolute: page.title },
   description: page.description,
   keywords: page.keywords,
   alternates: getAlternates(`/${page.slug}`),
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 }
 
 const intro =
-  "Ce guide aide les ménages de Wallonie à préparer un éventuel changement de fournisseur d’électricité ou de gaz. Les modalités, délais et frais éventuels dépendent de la situation et du contrat : vérifiez les conditions applicables auprès de votre fournisseur avant toute décision."
+  "Ce guide pratique s’adresse aux ménages de Wallonie qui envisagent de changer de fournisseur d’électricité ou de gaz. Préparez les renseignements de votre point de fourniture, puis vérifiez les conditions de votre contrat et les démarches adaptées à votre situation avant de souscrire."
 
 const highlights = [
   "Guide pratique pour la Wallonie",
@@ -30,55 +30,53 @@ const highlights = [
 
 const sections: ContentSection[] = [
   {
-    id: "pourquoi-changer",
-    heading: "Préparer un changement de fournisseur en Wallonie",
+    id: "preparer-changement",
+    heading: "Avant de changer : réunir les informations utiles",
     paragraphs: [
-      "Avant de changer, rassemblez les informations de votre contrat actuel, votre consommation et vos préférences (prix fixe ou variable, modalités et service). Vérifiez ensuite que l’offre envisagée est disponible pour votre point de fourniture en Wallonie.",
-      "Un tarif d’appel ou une promotion ne suffit pas à établir le coût total. Examinez les frais fixes, la durée, les conditions de remise et les modalités de variation du prix.",
-      "Les étapes et conditions peuvent dépendre du type de contrat et de votre situation. Consultez les informations actuelles de votre fournisseur et les sources officielles wallonnes avant de prendre une décision.",
+      "Une facture récente constitue un bon point de départ : elle aide à retrouver votre fournisseur, le type d’énergie, la consommation et les références du point de fourniture. Ne transmettez que les données demandées par le fournisseur choisi et utilisez ses canaux officiels.",
+      "Vérifiez que l’offre envisagée est accessible à votre adresse en Wallonie et qu’elle correspond à votre situation (électricité, gaz ou les deux; profil de consommation; tarif fixe ou variable). Un prix d’appel ne suffit pas à établir le coût total : examinez aussi les frais fixes, les conditions de remise et les règles d’évolution du tarif.",
+    ],
+    bullets: [
+      "Une facture récente et le nom du fournisseur actuel",
+      "Le ou les codes EAN du point de fourniture concerné, si demandés (électricité et gaz ont des identifiants distincts)",
+      "La consommation annuelle ou les relevés utiles disponibles sur vos factures",
+      "Votre contrat actuel et ses conditions, notamment la durée, les modalités de fin et toute promotion en cours",
+      "L’adresse exacte du logement et la date souhaitée, particulièrement en cas de déménagement",
+      "Les coordonnées et informations complémentaires uniquement si le nouveau fournisseur les demande",
     ],
   },
   {
     id: "etapes-changement",
-    heading: "Les étapes du changement de fournisseur",
+    heading: "Étapes pratiques pour comparer et souscrire",
     paragraphs: [
-      "Le parcours dépend des conditions contractuelles et des informations demandées par le fournisseur choisi. Avant toute souscription, vérifiez les étapes, la date de prise d’effet et les éventuels frais applicables à votre situation.",
-      "Une facture récente peut aider à retrouver votre consommation, votre type de contrat et les identifiants du point de fourniture. Ne transmettez que les informations nécessaires au fournisseur ou au service sollicité.",
+      "Comparez les offres sur une même période et pour un profil de consommation comparable. En Wallonie, CompaCWaPE permet de consulter les offres selon les données saisies; vérifiez la date, les hypothèses et les conditions dans les documents du fournisseur avant votre choix.",
+      "Avant de confirmer, demandez au fournisseur choisi de détailler le parcours applicable : informations requises, démarches prises en charge, date prévue de début et éventuelles actions qui vous incombent. Les modalités peuvent différer selon le contrat, un déménagement ou une autre situation particulière.",
     ],
     bullets: [
-      "Rassemblez une facture récente et les informations de consommation utiles",
-      "Vérifiez la disponibilité de l’offre pour votre point de fourniture en Wallonie",
-      "Lisez les conditions tarifaires, promotionnelles et de résiliation",
-      "Confirmez avec le fournisseur choisi les démarches et la date de prise d’effet",
-      "Conservez les documents et confirmations liés à votre demande",
-    ],
-  },
-  {
-    id: "vos-droits",
-    heading: "Vérifier les conditions de résiliation",
-    paragraphs: [
-      "Les droits de résiliation, délais et frais éventuels dépendent du contrat, de votre situation et des règles en vigueur. Vérifiez les conditions contractuelles et les informations officielles à la date de votre demande avant de résilier ou de souscrire.",
-      "Conservez les confirmations et documents liés au changement. Demandez au fournisseur de préciser toute condition, date ou frais qui ne serait pas clair.",
-      "Un changement de fournisseur concerne le contrat de fourniture. Pour une question de raccordement ou de réseau, consultez le gestionnaire compétent pour votre commune.",
+      "Comparer les tarifs et conditions pour votre adresse et votre consommation",
+      "Relire le contrat actuel et identifier les clauses pertinentes pour votre situation",
+      "Vérifier l’offre, la durée, les tarifs, les frais et les conditions promotionnelles",
+      "Demander au nouveau fournisseur de confirmer les formalités et la date de prise d’effet",
+      "Conserver l’offre, le contrat signé et les confirmations reçues",
+      "Relever ou transmettre un index si le gestionnaire ou le fournisseur le demande pour votre situation",
     ],
     links: [
-      { href: "https://www.cwape.be/", label: "Consulter la CWaPE, régulateur wallon", external: true },
-      { href: "/changer-fournisseur-electricite-gaz-belgique", label: "Voir le guide national sur les points à vérifier" },
+      { href: "https://www.compacwape.be/", label: "Utiliser CompaCWaPE, le comparateur officiel wallon", external: true },
+      { href: "/comparateur-gaz-wallonie", label: "Comprendre les contrats et critères de comparaison du gaz en Wallonie" },
     ],
   },
   {
-    id: "erreurs-a-eviter",
-    heading: "Les points à vérifier avant de souscrire",
+    id: "conditions-contrat-situation",
+    heading: "Les vérifications dépendent du contrat et de votre situation",
     paragraphs: [
-      "Avant de souscrire, lisez le contrat et vérifiez que les prix et conditions correspondent à votre situation. Une promotion doit être évaluée avec sa durée, ses critères d’éligibilité et le tarif qui s’applique ensuite.",
-      "Comparez des coûts établis sur la même période et le même profil de consommation. Si une donnée manque ou n’est pas datée, demandez une confirmation au fournisseur.",
+      "Ne présumez pas qu’un délai, des frais ou une démarche s’appliquent de la même manière à tous les consommateurs. Vérifiez les conditions générales et particulières de votre contrat, la façon dont il a été conclu et les circonstances de votre demande (changement de fournisseur, déménagement ou modification du contrat). En cas de doute, demandez une confirmation écrite au fournisseur.",
+      "Les informations réglementaires peuvent évoluer. Consultez les ressources officielles et les conditions contractuelles à la date de votre démarche; les liens ci-dessous ont été consultés le 29 novembre 2026 et ne remplacent pas la vérification des textes en vigueur.",
+      "Ce guide est consacré aux étapes pratiques en Wallonie. Pour les explications générales applicables à l’échelle belge, consultez notre guide national distinct.",
     ],
-    bullets: [
-      "Ne pas comparer uniquement sur la réduction de bienvenue",
-      "Vérifier le type de tarif (fixe ou variable) et sa durée",
-      "Prendre en compte votre consommation réelle, pas une moyenne générique",
-      "Ne pas oublier de relever votre index au moment du changement",
-      "Comparer à nouveau à l'échéance pour rester sur la meilleure offre",
+    links: [
+      { href: "https://www.cwape.be/", label: "CWaPE — régulateur wallon de l’énergie (consulté le 29 novembre 2026)", external: true },
+      { href: "https://economie.fgov.be/fr/themes/energie", label: "SPF Économie — informations officielles sur l’énergie (consultées le 29 novembre 2026)", external: true },
+      { href: "/changer-fournisseur-electricite-gaz-belgique", label: "Lire le guide national sur les conditions générales et les droits" },
     ],
   },
 ]
