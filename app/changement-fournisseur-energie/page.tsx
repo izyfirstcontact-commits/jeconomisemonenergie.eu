@@ -63,6 +63,7 @@ const sections: ContentSection[] = [
     links: [
       { href: "https://www.compacwape.be/", label: "Utiliser CompaCWaPE, le comparateur officiel wallon", external: true },
       { href: "/comparateur-gaz-wallonie", label: "Comprendre les contrats et critères de comparaison du gaz en Wallonie" },
+      { href: "/guides/facture-electricite-gaz-wallonie", label: "Lire et comprendre une facture d’électricité ou de gaz" },
     ],
   },
   {

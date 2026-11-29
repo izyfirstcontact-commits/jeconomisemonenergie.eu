@@ -77,6 +77,7 @@ const sections: ContentSection[] = [
       { href: "https://www.compacwape.be/", label: "Accéder à CompaCWaPE", external: true },
       { href: "/cwape-simulateur", label: "Lire notre guide sur CompaCWaPE" },
       { href: "/changement-fournisseur-energie", label: "Préparer un changement de fournisseur en Wallonie" },
+      { href: "/guides/facture-electricite-gaz-wallonie", label: "Comprendre sa facture et les composantes du prix" },
     ],
   },
 ]

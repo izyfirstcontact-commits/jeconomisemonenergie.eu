@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 import dynamic from "next/dynamic"
 import { NavbarWithAuth } from "@/components/navbar-with-auth"
 import { HeroSection } from "@/components/hero-section"
@@ -19,8 +20,8 @@ const Footer = dynamic(() => import("@/components/footer").then((mod) => mod.Foo
 const MobileStickyCTA = dynamic(() => import("@/components/mobile-sticky-cta").then((mod) => mod.MobileStickyCTA))
 
 export const metadata: Metadata = {
-  title: { absolute: "Comparateur énergie en Wallonie | Électricité et gaz" },
-  description: "En Wallonie, préparez votre démarche pour l’électricité ou le gaz. Estimation indicative, étapes expliquées et parcours adaptés aux particuliers et pros.",
+  title: { absolute: "Énergie en Wallonie : estimation et accompagnement" },
+  description: "Service privé d’accompagnement pour les démarches d’électricité et de gaz en Wallonie. Estimation indicative, sans comparaison exhaustive des tarifs en temps réel; CompaCWaPE reste l’outil officiel de comparaison.",
   alternates: {
     canonical: "https://jeconomisemonenergie.eu/",
     languages: {
@@ -29,8 +30,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Comparateur énergie en Wallonie | Jeconomisemonenergie.eu",
-    description: "Un parcours énergie destiné aux particuliers et professionnels de Wallonie.",
+    title: "Énergie en Wallonie : estimation et accompagnement | Jeconomisemonenergie.eu",
+    description: "Service privé d’accompagnement en Wallonie, distinct de CompaCWaPE. Estimation indicative pour préparer une démarche énergie.",
     url: "https://jeconomisemonenergie.eu/",
     locale: "fr_BE",
     type: "website",
@@ -86,6 +87,33 @@ export default function HomePage() {
                 Le parcours vous aide à structurer une demande; il ne remplace pas la lecture des conditions contractuelles ni les outils officiels de comparaison.
               </p>
             </div>
+          </div>
+        </section>
+        <section aria-labelledby="ressources-wallonie" className="py-12 md:py-16">
+          <div className="mx-auto max-w-7xl px-4 md:px-6 lg:px-8">
+            <h2 id="ressources-wallonie" className="text-xl font-bold tracking-tight text-foreground md:text-3xl">
+              S’informer avant de choisir un contrat en Wallonie
+            </h2>
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground md:text-base">
+              Nos guides pratiques sont distincts du comparateur officiel CompaCWaPE. Ils expliquent les contrats et les démarches; notre service privé propose un accompagnement et une estimation indicative.
+            </p>
+            <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                { href: "/guides/facture-electricite-gaz-wallonie", label: "Comprendre sa facture d’électricité et de gaz" },
+                { href: "/guides/comparateurs-prix-electricite-gaz-belgique", label: "Comparer les contrats et leurs conditions" },
+                { href: "/comparateur-gaz-wallonie", label: "Examiner un contrat de gaz en Wallonie" },
+                { href: "/cwape-simulateur", label: "Découvrir CompaCWaPE, l’outil officiel" },
+              ].map((resource) => (
+                <li key={resource.href}>
+                  <Link href={resource.href} className="block rounded-xl border border-border bg-card p-4 text-sm font-medium text-foreground transition hover:border-primary/40 hover:bg-primary/5">
+                    {resource.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <Link href="/guides" className="mt-4 inline-block text-sm font-semibold text-primary underline underline-offset-4">
+              Voir tous les guides énergie
+            </Link>
           </div>
         </section>
         <TarifsSection />

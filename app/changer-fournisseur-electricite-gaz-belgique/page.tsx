@@ -5,7 +5,7 @@ import { SILO_PAGES, getAlternates, SITE_URL } from "@/lib/seo"
 const page = SILO_PAGES.find((p) => p.slug === "changer-fournisseur-electricite-gaz-belgique")!
 
 export const metadata: Metadata = {
-  title: page.title,
+  title: { absolute: page.title },
   description: page.description,
   keywords: page.keywords,
   alternates: getAlternates(`/${page.slug}`),
@@ -53,6 +53,7 @@ const sections: ContentSection[] = [
       { href: "https://www.cwape.be/", label: "Consulter les informations officielles de la CWaPE", external: true },
       { href: "https://economie.fgov.be/fr/themes/energie", label: "Consulter les informations Énergie du SPF Économie (page mise à jour le 10 juin 2025)", external: true },
       { href: "/changement-fournisseur-energie", label: "Voir le guide pratique pour la Wallonie" },
+      { href: "/guides/facture-electricite-gaz-wallonie", label: "Comprendre sa facture d’énergie en Wallonie" },
     ],
   },
   {

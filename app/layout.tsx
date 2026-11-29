@@ -15,10 +15,10 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 export const metadata: Metadata = {
   metadataBase: new URL('https://jeconomisemonenergie.eu'),
   title: {
-    default: 'Comparateur énergie en Wallonie | Jeconomisemonenergie.eu',
+    default: 'Accompagnement énergie en Wallonie | Jeconomisemonenergie.eu',
     template: '%s | Jeconomisemonenergie.eu'
   },
-  description: 'Service d’accompagnement pour comparer les offres d’électricité et de gaz en Wallonie, destiné aux particuliers et aux professionnels.',
+  description: 'Service privé d’accompagnement pour les démarches d’électricité et de gaz en Wallonie. Estimation indicative, distincte du comparateur officiel CompaCWaPE.',
   keywords: ['comparateur énergie Wallonie', 'comparateur électricité Wallonie', 'comparateur gaz Wallonie', 'fournisseur énergie Wallonie', 'Jeconomisemonenergie.eu'],
   authors: [{ name: 'Jeconomisemonenergie.eu', url: 'https://jeconomisemonenergie.eu' }],
   creator: 'Jeconomisemonenergie.eu',
@@ -43,21 +43,21 @@ export const metadata: Metadata = {
     locale: 'fr_BE',
     url: 'https://jeconomisemonenergie.eu',
     siteName: 'Jeconomisemonenergie.eu',
-    title: 'Comparateur énergie en Wallonie | Jeconomisemonenergie.eu',
-    description: 'Accompagnement pour les particuliers et les professionnels qui souhaitent comparer les options d’électricité et de gaz en Wallonie.',
+    title: 'Accompagnement énergie en Wallonie | Jeconomisemonenergie.eu',
+    description: 'Service privé d’accompagnement avec estimation indicative pour les particuliers et les professionnels de Wallonie. CompaCWaPE reste l’outil officiel de comparaison.',
     images: [
       {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Jeconomisemonenergie.eu - Comparateur énergie en Wallonie',
+        alt: 'Jeconomisemonenergie.eu - accompagnement énergie en Wallonie',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Comparateur énergie en Wallonie | Jeconomisemonenergie.eu',
-    description: 'Accompagnement pour les particuliers et les professionnels qui souhaitent comparer les options d’électricité et de gaz en Wallonie.',
+    title: 'Accompagnement énergie en Wallonie | Jeconomisemonenergie.eu',
+    description: 'Service privé d’accompagnement avec estimation indicative pour les particuliers et les professionnels de Wallonie. CompaCWaPE reste l’outil officiel de comparaison.',
     images: ['/og-image.jpg'],
   },
   other: {
@@ -91,7 +91,7 @@ export default function RootLayout({
     '@type': 'WebSite',
     name: 'Jeconomisemonenergie.eu',
     url: 'https://jeconomisemonenergie.eu',
-    description: 'Service d’accompagnement pour comparer les options d’électricité et de gaz en Wallonie, pour les particuliers et les professionnels.',
+    description: 'Service privé d’accompagnement pour les démarches d’électricité et de gaz en Wallonie, avec estimation indicative; distinct de CompaCWaPE.',
     publisher: {
       '@type': 'Organization',
       name: 'Jeconomisemonenergie.eu',

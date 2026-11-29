@@ -106,10 +106,10 @@ export function TarifsSection() {
             {/* Header */}
             <div className="mb-10 text-center">
           <h2 className="text-2xl font-bold tracking-tight text-foreground md:text-3xl lg:text-4xl text-balance">
-            Tarifs d{"'"}énergie en Belgique
+            Offres d’énergie présentées sur le site
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-muted-foreground md:text-base">
-            Consultez les tarifs actuels des principaux fournisseurs d{"'"}électricité et de gaz.
+            Les offres ci-dessous sont celles renseignées dans le catalogue du site. Cette liste n’est pas présentée comme exhaustive; vérifiez la validité, la disponibilité et les conditions auprès du fournisseur et consultez CompaCWaPE pour comparer les offres en Wallonie.
           </p>
         </div>
 
@@ -118,7 +118,7 @@ export function TarifsSection() {
           <div className="mb-8 flex items-center justify-center gap-2 rounded-lg bg-primary/5 px-4 py-3 border border-primary/10">
             <Clock className="size-4 text-primary" />
             <span className="text-sm font-medium text-foreground">
-              Dernière MAJ : {lastUpdate}
+              Données chargées le {lastUpdate} — cette date ne confirme pas la date de validité des tarifs
             </span>
           </div>
         )}

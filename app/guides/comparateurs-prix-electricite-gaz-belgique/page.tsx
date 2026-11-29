@@ -50,7 +50,7 @@ const sections: GuideSection[] = [
     blocks: [
       { type: "paragraph", text: "Une comparaison utile doit indiquer les produits réellement inclus, le public éligible, la région couverte, la source et la date des prix, ainsi que les composantes non incluses. Vérifiez que votre profil et votre période de consommation correspondent aux hypothèses du calcul." },
       { type: "paragraph", text: "CompaCWaPE est l’outil officiel de la CWaPE pour comparer les offres d’électricité et de gaz en Wallonie. Le parcours de Jeconomisemonenergie.eu est distinct : il recueille des informations pour préparer une demande et fournit une estimation indicative, sans comparer les tarifs en temps réel." },
-      { type: "links", links: [{ href: "https://www.compacwape.be/", label: "Consulter le comparateur officiel CompaCWaPE", external: true }, { href: "/comparateur-gaz-wallonie", label: "Lire nos repères pour examiner un contrat de gaz en Wallonie" }] },
+      { type: "links", links: [{ href: "https://www.compacwape.be/", label: "Consulter le comparateur officiel CompaCWaPE", external: true }, { href: "/comparateur-gaz-wallonie", label: "Lire nos repères pour examiner un contrat de gaz en Wallonie" }, { href: "/guides/facture-electricite-gaz-wallonie", label: "Comprendre les postes d’une facture d’énergie" }] },
 
     ],
   },
@@ -89,6 +89,7 @@ export default function ComparateursPrixElectriciteGazBelgiquePage() {
   return (
     <GuidePageTemplate
       slug={page.slug}
+      region={page.region}
       h1={page.h1}
       intro={intro}
       highlights={highlights}

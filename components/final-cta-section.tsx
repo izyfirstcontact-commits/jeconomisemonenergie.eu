@@ -17,12 +17,12 @@ export function FinalCTASection() {
         >
           <div className="grid gap-6 md:gap-10 lg:grid-cols-[1fr_0.9fr] lg:items-center">
             <div className="space-y-6">
-              <Badge className="bg-primary/10 text-primary border-primary/20 font-medium">Prêt à économiser ?</Badge>
+              <Badge className="bg-primary/10 text-primary border-primary/20 font-medium">Préparez votre démarche en Wallonie</Badge>
               <h2 className="text-xl font-bold tracking-tight text-foreground md:text-3xl lg:text-4xl text-balance">
-                Lancez votre bilan énergie et recevez une proposition sur mesure.
+                Faites le point sur votre contrat d’électricité ou de gaz.
               </h2>
               <p className="max-w-2xl text-sm md:text-base leading-relaxed text-muted-foreground">
-                Avec JECONOMISEMONENERGIE.EU, vous bénéficiez d{"'"}un comparateur expert et d{"'"}un accompagnement complet sans aucun engagement.
+                Jeconomisemonenergie.eu est un service privé d’accompagnement. Le parcours peut afficher une estimation indicative; il ne remplace pas CompaCWaPE et ne compare pas en temps réel toutes les offres.
               </p>
             </div>
             <div className="flex flex-col gap-3 md:gap-4 sm:flex-row sm:justify-end">
