@@ -20,8 +20,8 @@ const Footer = dynamic(() => import("@/components/footer").then((mod) => mod.Foo
 const MobileStickyCTA = dynamic(() => import("@/components/mobile-sticky-cta").then((mod) => mod.MobileStickyCTA))
 
 export const metadata: Metadata = {
-  title: { absolute: "Énergie en Wallonie : estimation et accompagnement" },
-  description: "Service privé d’accompagnement pour les démarches d’électricité et de gaz en Wallonie. Estimation indicative, sans comparaison exhaustive des tarifs en temps réel; CompaCWaPE reste l’outil officiel de comparaison.",
+  title: { absolute: "Comparateur énergie Wallonie | Service privé" },
+  description: "Comparateur énergie Wallonie privé pour comparer l’électricité et le gaz et être accompagné dans le changement de fournisseur. CompaCWaPE est l’outil officiel de la CWaPE; économies éventuelles non garanties.",
   alternates: {
     canonical: "https://jeconomisemonenergie.eu/",
     languages: {
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Énergie en Wallonie : estimation et accompagnement | Jeconomisemonenergie.eu",
-    description: "Service privé d’accompagnement en Wallonie, distinct de CompaCWaPE. Estimation indicative pour préparer une démarche énergie.",
+    title: "Comparateur énergie Wallonie | Jeconomisemonenergie.eu",
+    description: "Service privé de comparaison d’offres d’électricité et de gaz et d’accompagnement au changement de fournisseur en Wallonie. CompaCWaPE est l’outil officiel de la CWaPE.",
     url: "https://jeconomisemonenergie.eu/",
     locale: "fr_BE",
     type: "website",
@@ -61,10 +61,10 @@ export default function HomePage() {
           <div className="mx-auto grid max-w-7xl gap-8 px-4 md:grid-cols-2 md:px-6 lg:px-8">
             <div>
               <h2 id="parcours-accompagnement" className="text-xl font-bold tracking-tight text-foreground md:text-3xl">
-                Un parcours d’accompagnement pour votre énergie en Wallonie
+                Comparateur énergie Wallonie : comparaison privée et accompagnement
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
-                Choisissez le parcours qui correspond à votre situation, particulier ou professionnel, puis renseignez les éléments demandés sur votre contrat et votre consommation. Ces informations servent à préparer votre demande d’accompagnement; elles ne déclenchent pas automatiquement un changement de fournisseur.
+                Jeconomisemonenergie.be est un service privé de comparaison et d’accompagnement pour le changement de fournisseur d’électricité et de gaz en Wallonie. Particuliers et professionnels peuvent demander un examen de leur situation et être recontactés pour étudier les prochaines étapes; aucune souscription n’est automatique.
               </p>
               <ol className="mt-5 list-inside list-decimal space-y-2 text-sm leading-relaxed text-muted-foreground md:text-base">
                 <li>Décrivez votre situation et le type d’énergie concerné.</li>
@@ -78,7 +78,7 @@ export default function HomePage() {
                 Comprendre l’estimation et la comparaison tarifaire
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
-                Le simulateur fournit un repère indicatif à partir des informations saisies. Ce résultat n’est ni un devis ni une économie garantie : il ne repose pas sur une comparaison exhaustive et actualisée en temps réel de toutes les offres adaptées à votre profil.
+                L’estimation affichée à partir des informations saisies est indicative. Elle ne constitue ni un devis ni une économie garantie, et ne signifie pas qu’une comparaison exhaustive et actualisée en temps réel de toutes les offres adaptées à votre profil a été réalisée.
               </p>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground md:text-base">
                 Pour comparer des tarifs, vérifiez les fiches tarifaires en vigueur, les frais fixes, les composantes de réseau et prélèvements, ainsi que la durée et les conditions du contrat. Les offres et leur disponibilité peuvent varier selon la situation et le lieu de fourniture en Wallonie.
@@ -95,7 +95,7 @@ export default function HomePage() {
               S’informer avant de choisir un contrat en Wallonie
             </h2>
             <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground md:text-base">
-              Nos guides pratiques sont distincts du comparateur officiel CompaCWaPE. Ils expliquent les contrats et les démarches; notre service privé propose un accompagnement et une estimation indicative.
+              Nos guides pratiques sont distincts de CompaCWaPE, l’outil officiel de comparaison de la CWaPE. Jeconomisemonenergie.be est un service privé de comparaison et d’accompagnement pour changer de fournisseur; l’estimation affichée reste indicative.
             </p>
             <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {[

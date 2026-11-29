@@ -69,7 +69,7 @@ export function HeroCalculator() {
         <div className="mb-5 flex items-center gap-2">
           <Badge className="gap-1 bg-primary/10 text-primary border-primary/20 font-medium">
             <Sparkles className="size-3.5" />
-            Estimateur gratuit
+            Estimation indicative
           </Badge>
         </div>
 

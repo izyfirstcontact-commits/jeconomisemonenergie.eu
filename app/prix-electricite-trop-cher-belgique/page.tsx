@@ -77,9 +77,9 @@ const faqs = [
       "Le plus souvent parce que votre contrat est ancien et n'a jamais été renégocié : les fournisseurs réservent leurs meilleurs tarifs aux nouveaux clients. S'ajoutent la hausse des prix de gros, l'indexation des contrats variables et les coûts de réseau propres à votre région. Comparer permet de voir immédiatement si vous payez au-dessus du marché.",
   },
   {
-    question: "Est-ce vraiment gratuit de comparer et de changer de fournisseur ?",
+    question: "Le service de comparaison est-il gratuit et comment est-il rémunéré ?",
     answer:
-      "Oui, totalement. La comparaison et le changement de fournisseur sont gratuits et sans engagement en Belgique. Nous sommes rémunérés par les fournisseurs uniquement si vous décidez de souscrire, ce qui ne change rien au prix que vous payez.",
+      "Les informations disponibles ici ne permettent pas de confirmer si le service est sans frais pour le client ni si Jeconomisemonenergie.eu perçoit une rémunération de fournisseurs. Demandez confirmation des éventuels frais et partenariats commerciaux avant toute décision ou souscription. En Wallonie, CompaCWaPE est l’outil officiel de comparaison de la CWaPE.",
   },
   {
     question: "Vais-je subir une coupure d'électricité en changeant de fournisseur ?",

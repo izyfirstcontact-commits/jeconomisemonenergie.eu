@@ -123,7 +123,7 @@ export function FloatingHelpWidget() {
           </div>
 
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-            Je peux estimer gratuitement vos économies. Cela prend moins de 2 minutes.
+            Je peux vous aider à examiner votre situation énergétique. Cela prend moins de 2 minutes.
           </p>
 
           <div className="mt-4 flex flex-col gap-2">

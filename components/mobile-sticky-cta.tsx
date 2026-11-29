@@ -1,6 +1,7 @@
 "use client"
 
 import { useState, useEffect } from "react"
+import Link from "next/link"
 import { Phone, ArrowUp } from "lucide-react"
 
 export function MobileStickyCTA() {
@@ -34,15 +35,15 @@ export function MobileStickyCTA() {
         }`}
       >
         <div className="mx-4 mb-4 rounded-2xl border border-border bg-card/95 p-4 shadow-lg backdrop-blur-xl">
-          <a
+          <Link
             href="/#formulaire"
             className="flex items-center justify-center gap-3 w-full rounded-xl bg-primary px-5 py-4 text-center text-sm font-semibold text-primary-foreground shadow-md transition hover:-translate-y-0.5 hover:bg-primary/90 hover:shadow-lg"
           >
             <Phone className="size-5" />
             Verifier mes economies
-          </a>
+          </Link>
           <p className="mt-3 text-center text-xs text-muted-foreground">
-            100% gratuit - Sans engagement - Resultats rapides
+            Comparaison privée - Demande sans souscription automatique
           </p>
         </div>
       </div>

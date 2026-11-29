@@ -15,10 +15,10 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 export const metadata: Metadata = {
   metadataBase: new URL('https://jeconomisemonenergie.eu'),
   title: {
-    default: 'Accompagnement énergie en Wallonie | Jeconomisemonenergie.eu',
+    default: 'Comparateur énergie Wallonie | Jeconomisemonenergie.eu',
     template: '%s | Jeconomisemonenergie.eu'
   },
-  description: 'Service privé d’accompagnement pour les démarches d’électricité et de gaz en Wallonie. Estimation indicative, distincte du comparateur officiel CompaCWaPE.',
+  description: 'Comparateur énergie Wallonie privé pour comparer l’électricité et le gaz et être accompagné dans le changement de fournisseur. CompaCWaPE est l’outil officiel de la CWaPE; économies éventuelles non garanties.',
   keywords: ['comparateur énergie Wallonie', 'comparateur électricité Wallonie', 'comparateur gaz Wallonie', 'fournisseur énergie Wallonie', 'Jeconomisemonenergie.eu'],
   authors: [{ name: 'Jeconomisemonenergie.eu', url: 'https://jeconomisemonenergie.eu' }],
   creator: 'Jeconomisemonenergie.eu',
@@ -43,8 +43,8 @@ export const metadata: Metadata = {
     locale: 'fr_BE',
     url: 'https://jeconomisemonenergie.eu',
     siteName: 'Jeconomisemonenergie.eu',
-    title: 'Accompagnement énergie en Wallonie | Jeconomisemonenergie.eu',
-    description: 'Service privé d’accompagnement avec estimation indicative pour les particuliers et les professionnels de Wallonie. CompaCWaPE reste l’outil officiel de comparaison.',
+    title: 'Comparateur énergie Wallonie | Jeconomisemonenergie.eu',
+    description: 'Service privé de comparaison d’offres d’électricité et de gaz et d’accompagnement au changement de fournisseur en Wallonie. CompaCWaPE est l’outil officiel de la CWaPE.',
     images: [
       {
         url: '/og-image.jpg',
@@ -56,8 +56,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Accompagnement énergie en Wallonie | Jeconomisemonenergie.eu',
-    description: 'Service privé d’accompagnement avec estimation indicative pour les particuliers et les professionnels de Wallonie. CompaCWaPE reste l’outil officiel de comparaison.',
+    title: 'Comparateur énergie Wallonie | Jeconomisemonenergie.eu',
+    description: 'Service privé de comparaison d’offres d’électricité et de gaz et d’accompagnement au changement de fournisseur en Wallonie. CompaCWaPE est l’outil officiel de la CWaPE.',
     images: ['/og-image.jpg'],
   },
   other: {
@@ -91,7 +91,7 @@ export default function RootLayout({
     '@type': 'WebSite',
     name: 'Jeconomisemonenergie.eu',
     url: 'https://jeconomisemonenergie.eu',
-    description: 'Service privé d’accompagnement pour les démarches d’électricité et de gaz en Wallonie, avec estimation indicative; distinct de CompaCWaPE.',
+    description: 'Service privé de comparaison et d’accompagnement pour le changement de fournisseur d’électricité et de gaz en Wallonie. CompaCWaPE est l’outil officiel de comparaison de la CWaPE.',
     publisher: {
       '@type': 'Organization',
       name: 'Jeconomisemonenergie.eu',

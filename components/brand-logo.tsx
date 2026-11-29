@@ -96,7 +96,7 @@ export function BrandHeader() {
           <svg className="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             <path d="M20 6L9 17l-5-5" strokeLinecap="round" strokeLinejoin="round"/>
           </svg>
-          <span>Comparaison gratuite</span>
+          <span>Comparaison privée</span>
         </div>
         <div className="flex items-center gap-1.5 text-xs md:text-sm">
           <svg className="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">

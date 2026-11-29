@@ -1,3 +1,4 @@
+import Link from "next/link"
 import { Badge } from "@/components/ui/badge"
 import {
   Accordion,
@@ -8,9 +9,9 @@ import {
 
 const faqs = [
   {
-    question: "Le service est-il vraiment gratuit ?",
+    question: "Le service est-il gratuit et comment est-il rémunéré ?",
     answer:
-      "Oui. Le parcours d’accompagnement est gratuit et sans engagement. Jeconomisemonenergie.eu est un service privé; il peut être rémunéré par des fournisseurs si vous choisissez une offre via la plateforme. Il ne compare pas de manière exhaustive les tarifs en temps réel. Pour comparer les offres wallonnes, consultez CompaCWaPE.",
+      "Les informations disponibles ici ne permettent pas de confirmer si le service est sans frais pour le client ni si Jeconomisemonenergie.be perçoit une rémunération de fournisseurs. Demandez la confirmation des éventuels frais et des partenariats commerciaux avant toute décision ou souscription. Jeconomisemonenergie.be est un service privé; CompaCWaPE est l’outil officiel de comparaison de la CWaPE en Wallonie.",
   },
   {
     question: "Combien de temps prend le changement de fournisseur ?",
@@ -80,12 +81,12 @@ export function FAQSection() {
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
             Nos experts sont à votre disposition pour répondre à vos questions et vous accompagner sans engagement.
           </p>
-          <a
+          <Link
             href="/#formulaire"
             className="mt-6 inline-flex w-full sm:w-auto items-center justify-center rounded-2xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-md transition hover:bg-primary/90 hover:shadow-lg"
           >
-            Contactez un conseiller gratuitement
-          </a>
+            Demander à être contacté
+          </Link>
         </div>
       </div>
     </section>

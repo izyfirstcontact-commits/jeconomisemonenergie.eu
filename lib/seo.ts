@@ -36,10 +36,10 @@ export const SILO_PAGES: SiloPage[] = [
   },
   {
     slug: "comparateur-gaz-wallonie",
-    title: "Contrat de gaz en Wallonie : tarifs et critères | Guide",
-    h1: "Comparer un contrat de gaz en Wallonie : tarifs et critères",
+    title: "Comparateur gaz Wallonie : contrats et critères | Guide",
+    h1: "Comparateur de gaz en Wallonie : contrats et critères à examiner",
     description:
-      "Guide pour examiner un contrat de gaz en Wallonie : prix du kWh, frais, tarif fixe ou variable et conditions. Le service privé fournit une estimation indicative; consultez CompaCWaPE pour comparer les offres disponibles.",
+      "Repères pour comparer les contrats de gaz en Wallonie : prix du kWh, frais, tarif fixe ou variable et conditions. Jeconomisemonenergie.be est un service privé de comparaison et d’accompagnement au changement de fournisseur; CompaCWaPE est l’outil officiel de la CWaPE.",
     region: "Wallonie",
     keywords: [
       "comparateur gaz Wallonie",
@@ -197,10 +197,10 @@ export const SILO_PAGES: SiloPage[] = [
   },
   {
     slug: "prix-electricite-trop-cher-belgique",
-    title: "Prix Électricité Trop Cher Belgique 2026 | Comparateur Gratuit",
-    h1: "Prix de l'électricité trop cher en Belgique ? Comparez et payez moins dès ce mois",
+    title: "Facture d’électricité élevée en Belgique : repères pour agir",
+    h1: "Votre facture d’électricité est élevée ? Repères pour agir en Belgique",
     description:
-      "Facture d'électricité qui explose en Belgique ? Comparez en 2 min les fournisseurs les moins chers près de chez vous. 100% gratuit, sans engagement.",
+      "Découvrez les postes qui influencent votre facture d’électricité et les critères à examiner pour comparer les fournisseurs. Service privé de comparaison et d’accompagnement; économies éventuelles non garanties.",
     region: "Belgique",
     keywords: [
       "prix électricité trop cher Belgique",
@@ -217,7 +217,7 @@ export const SILO_PAGES: SiloPage[] = [
     title: "Meilleur tarif électricité & gaz Belgique 2026 | Wallonie, Bruxelles, Flandre",
     h1: "Comparer le meilleur tarif d'électricité et de gaz en Wallonie, à Bruxelles et en Flandre",
     description:
-      "Trouvez le meilleur tarif d'électricité et de gaz en Belgique en 2026. Comparez fixe et variable selon votre région (ORES, Sibelga, Fluvius) et économisez jusqu'à 35%.",
+      "Repères pour comparer les contrats d’électricité et de gaz en Belgique, selon votre région et les conditions des offres. Jeconomisemonenergie.eu est un service privé; les économies éventuelles ne sont pas garanties.",
     region: "Belgique",
     keywords: [
       "meilleur tarif électricité Belgique",
@@ -260,10 +260,10 @@ export const GUIDE_PAGES: GuidePage[] = [
   },
   {
     slug: "comparateurs-prix-electricite-gaz-belgique",
-    title: "Comparer l’électricité et le gaz en Wallonie | Guide",
-    h1: "Comparer les contrats d’électricité et de gaz en Wallonie",
+    title: "Comparateur énergie Wallonie : repères et critères | Guide",
+    h1: "Comparateur énergie Wallonie : comparer électricité et gaz",
     description:
-      "Repères pour examiner les contrats d’électricité et de gaz en Wallonie, les composantes du prix et les informations à vérifier avant de changer de fournisseur.",
+      "Repères pour comparer les contrats d’électricité et de gaz en Wallonie. Jeconomisemonenergie.be est un service privé de comparaison et d’accompagnement au changement de fournisseur; CompaCWaPE, outil officiel de la CWaPE, permet de consulter les offres wallonnes.",
     region: "Wallonie",
     keywords: [
       "comparateur énergie Wallonie",
